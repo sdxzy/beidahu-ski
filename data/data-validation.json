@@ -1,0 +1,271 @@
+{
+  "terrainSelection": {
+    "selected": "Copernicus DEM GLO-30 native public crop, N43E126 tile version 01",
+    "candidateSha256": "fd25a2659d9abf55ee008952a54d96f0cf31927e778b2c1b076877ec01b4fcbc",
+    "selectedOn": "2026-11-27",
+    "reasons": [
+      "Traceable radar acquisition era newer than SRTM 2000",
+      "Native approximately 22 by 31 metre samples without extra resampling",
+      "Complete local height coverage; no external DEM filling; quality layers retained",
+      "Current tile licence permits redistribution and derivatives with attribution and notices"
+    ],
+    "notClaimed": [
+      "best possible surveyed truth",
+      "current snow surface",
+      "verified piste edge geometry",
+      "validated local vertical accuracy",
+      "complete public-map compliance",
+      "navigation readiness"
+    ],
+    "amapPolicy": "Runtime capability tested separately; no proprietary terrain exported to this scene.",
+    "baseline": "research/public-source-snapshots/pre-copernicus-terrain.json",
+    "validation": "research/copernicus-candidate-validation.json"
+  },
+  "terrainQuality": {
+    "demMissingPixels": 0,
+    "externalDemFillPixels": 0,
+    "supplierInterpolatedPixels": 20,
+    "supplierSmoothedPixels": 8,
+    "heightErrorLayerMissingPixels": 28,
+    "independentlySurveyedLocalAccuracy": false,
+    "note": "28 pixels have supplier edits and no error-layer value; their DEM heights are present. Pixel spacing is not accuracy."
+  },
+  "dataIntegrity": {
+    "schemaVersion": 1,
+    "checkedOn": "2026-11-27",
+    "scope": "Restore existing local evidence and make profile sampling consistent; no network, new survey or geometry calibration; a separately reviewed terrain selection is permitted.",
+    "sourceFile": "data/raw/beidahu.osm",
+    "sourceSha256": "592654bb8fb0969faaf9867704ea0b335740374af781b2a39435c3ec9d75569c",
+    "terrainFileSha256": "9a40d30fed6acaf6bb59757ce4624873a6aa2db0c43a400f94e3330baf03fdb0",
+    "inputPreviewSha256": "1632fc0c74d3a00c0c041d2a547df1bc0c942a64a4b14094d032d406b9ca54e8",
+    "runCommand": "python3 data/enrich_scene.py",
+    "inputChain": [
+      "data/preview-data.json (existing grouping and geometry)",
+      "data/raw/beidahu.osm (unchanged complete source evidence)",
+      "research/official-pistes.json (unchanged old table)"
+    ],
+    "sourceWayRoundTripChecks": 101,
+    "sourceNodeRoundTripChecks": 1071,
+    "uniqueSourceNodeCount": 905,
+    "sourceOneWayDirectionChecks": 13,
+    "routes": 80,
+    "lifts": 19,
+    "stationsRestored": 28,
+    "stationEndpointTagsRetained": 28,
+    "stationEndpointNamesRetained": 26,
+    "geometryChangedExceptSequenceReversal": false,
+    "terrainChanged": true,
+    "terrainSelectionFile": "research/terrain-selection-2026-11-27.json",
+    "officialStatisticsChanged": false,
+    "displaySequenceChanges": [
+      {
+        "id": "1313917074",
+        "name": "未命名雪道（段 12）",
+        "sourceIds": [
+          1313917074
+        ],
+        "newPreviewDirection": {
+          "basis": "source_oneway",
+          "sourceRules": [
+            {
+              "sourceWayId": "1313917074",
+              "key": "oneway",
+              "value": "yes",
+              "orientationInGroup": "forward"
+            }
+          ],
+          "groupReversed": false,
+          "sourceDirectionConflict": false,
+          "automaticPlaybackAllowed": true,
+          "operationalDirectionVerified": false,
+          "note": "仅为中心线预览顺序；源单向标签不等于已核实当前运营方向。动态或冲突方向不推断。"
+        }
+      },
+      {
+        "id": "1313917079",
+        "name": "未命名雪道（段 15）",
+        "sourceIds": [
+          1313917079
+        ],
+        "newPreviewDirection": {
+          "basis": "source_oneway",
+          "sourceRules": [
+            {
+              "sourceWayId": "1313917079",
+              "key": "oneway",
+              "value": "yes",
+              "orientationInGroup": "forward"
+            }
+          ],
+          "groupReversed": false,
+          "sourceDirectionConflict": false,
+          "automaticPlaybackAllowed": true,
+          "operationalDirectionVerified": false,
+          "note": "仅为中心线预览顺序；源单向标签不等于已核实当前运营方向。动态或冲突方向不推断。"
+        }
+      },
+      {
+        "id": "1354178160",
+        "name": "未命名雪道（段 20）",
+        "sourceIds": [
+          1354178160
+        ],
+        "newPreviewDirection": {
+          "basis": "source_dynamic_direction_not_inferred",
+          "sourceRules": [
+            {
+              "sourceWayId": "1354178160",
+              "key": "oneway",
+              "value": "alternating",
+              "orientationInGroup": "forward"
+            }
+          ],
+          "groupReversed": false,
+          "sourceDirectionConflict": false,
+          "automaticPlaybackAllowed": false,
+          "operationalDirectionVerified": false,
+          "note": "仅为中心线预览顺序；源单向标签不等于已核实当前运营方向。动态或冲突方向不推断。"
+        }
+      },
+      {
+        "id": "1354178161",
+        "name": "未命名雪道（段 21）",
+        "sourceIds": [
+          1354178161
+        ],
+        "newPreviewDirection": {
+          "basis": "source_oneway",
+          "sourceRules": [
+            {
+              "sourceWayId": "1354178161",
+              "key": "oneway",
+              "value": "yes",
+              "orientationInGroup": "forward"
+            }
+          ],
+          "groupReversed": false,
+          "sourceDirectionConflict": false,
+          "automaticPlaybackAllowed": true,
+          "operationalDirectionVerified": false,
+          "note": "仅为中心线预览顺序；源单向标签不等于已核实当前运营方向。动态或冲突方向不推断。"
+        }
+      }
+    ],
+    "previewDirectionBasisCounts": {
+      "dem_high_endpoint_to_low_endpoint_for_preview_only": 65,
+      "source_oneway": 13,
+      "source_dynamic_direction_not_inferred": 2
+    },
+    "restrictedLift": {
+      "id": "1291642886",
+      "name": "未命名索道",
+      "accessStatus": "restricted_source_note",
+      "accessEvidence": [
+        {
+          "sourceWayId": "1291642886",
+          "sourceUrl": "https://www.openstreetmap.org/way/1291642886",
+          "tags": {
+            "note": "训练队内部使用。不对外"
+          }
+        }
+      ],
+      "operationStatus": "unknown"
+    },
+    "widthReferenceBandsSuppressed": [
+      {
+        "id": "917201338",
+        "name": "D5昆仑大道",
+        "officialAverageM": 32,
+        "reason": "name_match_length_discrepancy"
+      },
+      {
+        "id": "917201348",
+        "name": "H16暮雪道",
+        "officialAverageM": 40,
+        "reason": "name_match_length_discrepancy"
+      },
+      {
+        "id": "917201352",
+        "name": "D10",
+        "officialAverageM": 35,
+        "reason": "name_match_length_discrepancy"
+      },
+      {
+        "id": "917201364",
+        "name": "D17",
+        "officialAverageM": 35,
+        "reason": "name_match_length_discrepancy"
+      },
+      {
+        "id": "1245451207",
+        "name": "挑战者之路",
+        "officialAverageM": 25,
+        "reason": "name_match_length_discrepancy"
+      },
+      {
+        "id": "1245451210",
+        "name": "D21",
+        "officialAverageM": 30,
+        "reason": "name_match_length_discrepancy"
+      }
+    ],
+    "widthReferenceBandsAllowed": 27,
+    "heightSampling": {
+      "method": "projected rendered DEM triangles",
+      "sampleCount": 3840,
+      "maxStoredSampleHeightDifferenceM": 0.049990103864274715,
+      "storedHeightPrecisionM": 0.1,
+      "newTerrainAccuracyClaim": false,
+      "runtimeNote": "For exact HUD altitude between samples, the renderer should sample its triangle height at the current point instead of interpolating stored sample heights."
+    },
+    "checksPassed": [
+      "raw way tags, node IDs, versions and timestamps round-trip",
+      "raw node coordinates and tags round-trip",
+      "source one-way order respected",
+      "reverse and conflicting multi-way directions checked",
+      "dynamic directions not inferred",
+      "group IDs and source geometry retained",
+      "training-only lift note retained without granting public access",
+      "station tags and names retained",
+      "six conflicting width references excluded from route bands",
+      "official raw statistics unchanged",
+      "sample heights agree with rendered DEM triangles within 0.1m storage precision"
+    ],
+    "limits": [
+      "Community direction/access tags are source evidence, not current operator confirmation.",
+      "Stations are mapped nodes, not surveyed boarding platforms or certified transfer links.",
+      "All geometries remain uncalibrated; navigationReady remains false.",
+      "Matching the interpolation methods does not improve the resolution or accuracy of the historical DEM."
+    ],
+    "changeComparison": "pre-fix scene snapshot on the same raw OSM source, retained across repeat builds",
+    "sceneOutputSha256": "8b1bccd909f16a791027b38c17ba5c7ae8cc1cb91e012afabe63bd376da54421"
+  },
+  "independentLocalSurveyAvailable": false,
+  "navigationReady": false,
+  "amapRuntime": {
+    "checkedOn": "2026-11-27",
+    "browser": "Chrome",
+    "localOnly": true,
+    "requestedSdkVersion": "2.1Beta",
+    "reportedSdkVersion": "2.0",
+    "reportedVersionDoesNotProveFallback": true,
+    "scriptLoadObserved": true,
+    "mapCompleteObserved": true,
+    "getAltitudeMethodPresent": true,
+    "getAltitudeByContainerMethodPresent": true,
+    "terrainOptionRequested": true,
+    "visualTerrainVerified": false,
+    "observedView": "Tilted planar basemap; no mountain relief verified in the inspected view",
+    "coordinateConversion": "SDK callback returned failure; proxy HTTP 200; allowlisted API error code was unavailable",
+    "threePointAltitudeCheck": "not performed: reference coordinate conversion failed",
+    "rawWgs84OverlaysAdded": false,
+    "exportedAmapTerrain": false,
+    "credentialsCopiedToSkiSite": false,
+    "decision": "Do not adopt AMap as a verified local elevation source. Use separately licensed, audited Copernicus historical terrain instead.",
+    "limits": [
+      "AMap capability documentation is not proof of Beidahu local coverage or precision.",
+      "A complete map event and existence of methods do not prove terrain accuracy.",
+      "No diagnosis of expired key, quota or application permissions was established."
+    ]
+  }
+}

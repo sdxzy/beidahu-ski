@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-11-27",
+  "sourceDownloadDate": "2026-11-26",
+  "coordinateOrder": [
+    "longitude",
+    "latitude"
+  ],
+  "coordinateReferenceSystem": "WGS84",
+  "sourceFile": "data/raw/beidahu.osm",
+  "attribution": "© OpenStreetMap contributors · ODbL 1.0",
+  "sourceUrl": "https://api.openstreetmap.org/api/0.6/map?bbox=126.575,43.391,126.663,43.434",
+  "hotels": [
+    {
+      "id": "shanhuj",
+      "name": "山湖居",
+      "aliases": [
+        "山湖居"
+      ],
+      "coordinates": [
+        126.5996177,
+        43.4246734
+      ],
+      "locationStatus": "mapped",
+      "positionScope": "residential campus area, not entrance",
+      "positionMethod": "area-weighted centroid of matching OSM polygons",
+      "sourceUrls": [
+        "https://www.openstreetmap.org/way/1363031667"
+      ],
+      "osmIds": [
+        "way/1363031667"
+      ],
+      "matchedOsmNames": [
+        "山湖居"
+      ],
+      "sourceTags": [
+        {
+          "landuse": "residential",
+          "name": "山湖居"
+        }
+      ],
+      "note": "园区范围中心，不能代表某栋楼、雪具房或滑进滑出入口。"
+    },
+    {
+      "id": "xuehuj",
+      "name": "雪湖居",
+      "aliases": [
+        "雪湖居"
+      ],
+      "coordinates": [
+        126.6041256,
+        43.4228317
+      ],
+      "locationStatus": "mapped",
+      "positionScope": "residential campus area, not entrance",
+      "positionMethod": "area-weighted centroid of matching OSM polygons",
+      "sourceUrls": [
+        "https://www.openstreetmap.org/way/1363031668"
+      ],
+      "osmIds": [
+        "way/1363031668"
+      ],
+      "matchedOsmNames": [
+        "雪湖居"
+      ],
+      "sourceTags": [
+        {
+          "landuse": "residential",
+          "name": "雪湖居"
+        }
+      ],
+      "note": "园区范围中心，不能代表某栋楼、雪具房或滑进滑出入口。"
+    },
+    {
+      "id": "lehuj",
+      "name": "乐湖居",
+      "aliases": [
+        "乐湖居"
+      ],
+      "coordinates": null,
+      "locationStatus": "not_verified",
+      "positionScope": "unknown",
+      "positionMethod": null,
+      "sourceUrls": [],
+      "osmIds": [],
+      "matchedOsmNames": [],
+      "sourceTags": [],
+      "note": "现有OSM源没有可明确匹配的命名对象；保持未知，未猜测位置。"
+    },
+    {
+      "id": "north-america-time",
+      "name": "北美时光",
+      "aliases": [
+        "北大湖北美时光酒店",
+        "北美时光酒店"
+      ],
+      "coordinates": [
+        126.6092142,
+        43.4192481
+      ],
+      "locationStatus": "mapped",
+      "positionScope": "building footprint centre, not entrance",
+      "positionMethod": "area-weighted centroid of matching OSM polygons",
+      "sourceUrls": [
+        "https://www.openstreetmap.org/way/1123777407"
+      ],
+      "osmIds": [
+        "way/1123777407"
+      ],
+      "matchedOsmNames": [
+        "北大湖北美时光酒店"
+      ],
+      "sourceTags": [
+        {
+          "building": "yes",
+          "name": "北大湖北美时光酒店",
+          "tourism": "hotel"
+        }
+      ],
+      "note": "地图点或建筑中心仅供空间定位，不能证明步行/滑进滑出路线。"
+    },
+    {
+      "id": "holiday-inn",
+      "name": "吉林北大湖假日酒店",
+      "aliases": [
+        "吉林北大湖假日酒店"
+      ],
+      "coordinates": [
+        126.6092434,
+        43.4183906
+      ],
+      "locationStatus": "mapped",
+      "positionScope": "mapped hotel POI, not verified entrance",
+      "positionMethod": "OSM named POI",
+      "sourceUrls": [
+        "https://www.openstreetmap.org/node/10276998285"
+      ],
+      "osmIds": [
+        "node/10276998285"
+      ],
+      "matchedOsmNames": [
+        "吉林北大湖假日酒店"
+      ],
+      "sourceTags": [
+        {
+          "brand": "Holiday Inn",
+          "brand:wikidata": "Q2717882",
+          "name": "吉林北大湖假日酒店",
+          "tourism": "hotel"
+        }
+      ],
+      "note": "地图点或建筑中心仅供空间定位，不能证明步行/滑进滑出路线。"
+    },
+    {
+      "id": "club-med",
+      "name": "Club Med 北大湖",
+      "aliases": [
+        "ClubMed北大湖度假村",
+        "Club Med北大湖度假村"
+      ],
+      "coordinates": [
+        126.6143255,
+        43.4198901
+      ],
+      "locationStatus": "mapped",
+      "positionScope": "building footprint centre, not entrance",
+      "positionMethod": "area-weighted centroid of matching OSM polygons",
+      "sourceUrls": [
+        "https://www.openstreetmap.org/way/1363031685",
+        "https://www.openstreetmap.org/way/1363031686"
+      ],
+      "osmIds": [
+        "way/1363031685",
+        "way/1363031686"
+      ],
+      "matchedOsmNames": [
+        "ClubMed北大湖度假村",
+        "ClubMed北大湖度假村"
+      ],
+      "sourceTags": [
+        {
+          "building": "hotel",
+          "name": "ClubMed北大湖度假村"
+        },
+        {
+          "building": "hotel",
+          "name": "ClubMed北大湖度假村"
+        }
+      ],
+      "note": "地图点或建筑中心仅供空间定位，不能证明步行/滑进滑出路线。"
+    },
+    {
+      "id": "hyakumangoku",
+      "name": "百万石温泉酒店 / 百万石英迪格",
+      "aliases": [
+        "百万石温泉酒店",
+        "百万石英迪格",
+        "北大湖百万石温泉酒店"
+      ],
+      "coordinates": null,
+      "locationStatus": "not_verified",
+      "positionScope": "unknown",
+      "positionMethod": null,
+      "sourceUrls": [],
+      "osmIds": [],
+      "matchedOsmNames": [],
+      "sourceTags": [],
+      "note": "现有OSM源没有可明确匹配的命名对象；保持未知，未猜测位置。"
+    },
+    {
+      "id": "outside-resort-homestays",
+      "name": "山门外民宿",
+      "aliases": [],
+      "coordinates": null,
+      "locationStatus": "not_verified",
+      "positionScope": "unknown",
+      "positionMethod": null,
+      "sourceUrls": [],
+      "osmIds": [],
+      "matchedOsmNames": [],
+      "sourceTags": [],
+      "note": "现有OSM源没有可明确匹配的命名对象；保持未知，未猜测位置。"
+    },
+    {
+      "id": "jilin-city-hotels",
+      "name": "吉林市区酒店",
+      "aliases": [],
+      "coordinates": null,
+      "locationStatus": "not_verified",
+      "positionScope": "unknown",
+      "positionMethod": null,
+      "sourceUrls": [],
+      "osmIds": [],
+      "matchedOsmNames": [],
+      "sourceTags": [],
+      "note": "现有OSM源没有可明确匹配的命名对象；保持未知，未猜测位置。"
+    }
+  ],
+  "mappedCount": 5
+}

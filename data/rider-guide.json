@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-11-27",
+  "summary": {
+    "practiceFirst": [
+      "阳光大道",
+      "星光大道"
+    ],
+    "longRunFirst": [
+      "D14青云大道",
+      "H6岗梁道",
+      "H10追风大道"
+    ],
+    "longRunAlternative": [
+      "H18南楼大道",
+      "D8",
+      "D16"
+    ],
+    "notBigTurnPractice": [
+      "D15逍遥大道",
+      "D13闪电道",
+      "林海雪原"
+    ],
+    "note": "以下为公开雪道资料整理的通用学习参考，不代表任何人的能力评估，也不是现场安全评级；请按自身能力、开放情况、雪况和人流判断。",
+    "advancedTerrain": [
+      "D5昆仑大道",
+      "凌云大道",
+      "挑战者之路"
+    ]
+  },
+  "commonConditions": [
+    "先用熟悉方式看一趟，确认视野、雪面、路口和通行空间，再练动作。",
+    "回山前观察上方与两侧，控制弯形在可用空间内，不逆行、不突然横切整条道。",
+    "人多、冰硬、视线差或腿累时，减小难度；不要求每一段都纯走刃。",
+    "所有常规机压道都不据此认定可起跳；小蹦只安排在管理方明确开放、适合入门的指定地形里。"
+  ],
+  "routes": [
+    {
+      "id": "starlight",
+      "name": "星光大道",
+      "matchAliases": [
+        "星光大道"
+      ],
+      "priority": "warmup",
+      "recommendedUse": "热身、找回刃感、轻松长滑",
+      "practiceRecommendation": "适合先练连续收弯控速和左右刃节奏；只在视野清楚、有余量的区段做小幅回山，不横切整条雪道。",
+      "longRunRecommendation": "优先作为第一趟与疲劳后的轻松线；对熟练中级滑手，更适合热身而非整天冲速度。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "初级道会混行新手，看到人多就缩小弯形、主动留空间。",
+        "长初级道不等于每一段都适合大弯走刃。"
+      ],
+      "assessmentBasis": "当季确认为初级长道；旧表平均宽度不是整条道的最窄宽度。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "starlight",
+      "currentSeasonEvidence": "2026-11-16报道为初级、2279米、E索。",
+      "sourceRefs": [
+        "operator_table",
+        "current_opening"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "sunshine",
+      "name": "阳光大道",
+      "matchAliases": [
+        "阳光大道"
+      ],
+      "priority": "primary",
+      "recommendedUse": "走刃与回山练习首选候选",
+      "practiceRecommendation": "先选平整、空旷且能看清下方的区段练稳定弯形；回山前观察上方与两侧，不突然跨越其他人的下滑线。",
+      "longRunRecommendation": "适合反复练一段，不是最长连续巡游线；练几趟后换长道。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "旧表宽度数值较大，但拥挤和赛事安排会影响可用空间，不能把宽度当可独占空间。",
+        "冰硬或堆包时以稳住速度为先，不强求全程走刃。"
+      ],
+      "assessmentBasis": "官网旧表中级、相对宽阔、平均坡度较缓；据此优先用于动作练习，而不是保证当天雪面。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "sunshine",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "D14",
+      "name": "D14青云大道",
+      "matchAliases": [
+        "D14青云大道",
+        "青云大道"
+      ],
+      "priority": "primary",
+      "recommendedUse": "主力长滑、把动作放进连续滑行",
+      "practiceRecommendation": "先熟悉一趟，把走刃练习放在能稳定控速的段落；坡度变化处允许搓雪调整速度，不追求整道纯走刃。",
+      "longRunRecommendation": "可作为连续长距离练习节奏与体力的候选，熟悉路线后再决定是否重复滑行。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "当季列中级，不按旧表初中级标签降低判断。",
+        "长滑后腿累会影响控刃；休息后再练动作。",
+        "不把正常雪道起伏当起跳许可。"
+      ],
+      "assessmentBasis": "当季报道明确坡度有变化；旧表中等平均宽度。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "D14",
+      "currentSeasonEvidence": "2026-11-16报道为中级、3.2公里、G索；与官网旧表和OSM分段长度不同。",
+      "sourceRefs": [
+        "operator_table",
+        "current_opening"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "H6",
+      "name": "H6岗梁道",
+      "matchAliases": [
+        "H6岗梁道",
+        "岗梁道"
+      ],
+      "priority": "primary",
+      "recommendedUse": "第二条长滑主线、不同弯形节奏",
+      "practiceRecommendation": "已适应青云后再试；先用能随时收住速度的弯形熟悉路线，再挑宽松段练走刃。",
+      "longRunRecommendation": "长滑候选；需要稳定换刃与控速能力，是否适合取决于个人能力、当日雪面和人流。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "旧表平均坡度高于星光/阳光，局部坡度未知。",
+        "不要在路口、窄段和视野被遮挡处做大回山。"
+      ],
+      "assessmentBasis": "旧表中级，属于较长且落差较大的线路。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "H6",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "H10",
+      "name": "H10追风大道",
+      "matchAliases": [
+        "H10追风大道",
+        "追风大道"
+      ],
+      "priority": "primary",
+      "recommendedUse": "长距离畅滑、节奏与耐力",
+      "practiceRecommendation": "动作稳定时连续滑，若后半程开始急刹或后坐就停下来休息；练习目标是每个弯都能控制，不是更快。",
+      "longRunRecommendation": "长滑优先候选；适合体力最好的一段时间安排。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "长线不表示全程同一坡度；先侦察一趟。",
+        "“追风”名称不代表适合直冲或超速。"
+      ],
+      "assessmentBasis": "旧表中级长线，长度和落差都较大。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "H10",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "H18",
+      "name": "H18南楼大道",
+      "matchAliases": [
+        "H18南楼大道",
+        "南楼大道"
+      ],
+      "priority": "secondary",
+      "recommendedUse": "长巡游、恢复体力时换节奏",
+      "practiceRecommendation": "将练习拆在合适宽度的段落，不把整道当一条连续大弯训练场。",
+      "longRunRecommendation": "长巡游候选；接入与回程索道、是否完整开放先核实。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "旧表初中级/较长只是整体信息，不能代表每段简单。",
+        "线路连接和平缓段可能需要保持合理速度；不建议第一次盲跟。"
+      ],
+      "assessmentBasis": "旧表最长条目之一、平均坡度相对缓，但不据此保证完整路线当季范围。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "H18",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "D15",
+      "name": "D15逍遥大道",
+      "matchAliases": [
+        "D15逍遥大道",
+        "逍遥大道"
+      ],
+      "priority": "connector",
+      "recommendedUse": "轻松转场或恢复，不作走刃主练道",
+      "practiceRecommendation": "以稳定路线和避让为主；不建议在窄段练横向大回山。",
+      "longRunRecommendation": "可作轻松连接选择，但单板需留意平缓段，先确认接续走向。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "旧表平均宽度较窄，容错空间有限。",
+        "较缓不代表容易练大弯；遇新手和拥堵主动放弃动作练习。"
+      ],
+      "assessmentBasis": "旧表初级但窄，道名“逍遥”不等于任何动作都适合。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "D15",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "D5",
+      "name": "D5昆仑大道",
+      "matchAliases": [
+        "D5昆仑大道",
+        "昆仑大道"
+      ],
+      "priority": "defer",
+      "recommendedUse": "高级坡段，需具备相应能力",
+      "practiceRecommendation": "不作为走刃入门训练场；若尚不能从容处理陡坡，应选择已掌握的难度。",
+      "longRunRecommendation": "不作为一般中级长滑练习的优先候选；是否进入须按实际能力与现场条件判断。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "官网列高级，平均坡度明显更大，最陡段未核实。",
+        "能在中级道熟练换刃，不自动等于能安全滑所有高级道。"
+      ],
+      "assessmentBasis": "官网旧表列为高级陡坡，不宜仅凭中级道经验判断是否适合。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "D5",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "H16",
+      "name": "H16慕雪道",
+      "matchAliases": [
+        "H16慕雪道",
+        "H16暮雪道",
+        "暮雪道",
+        "慕雪道",
+        "慕雪大道"
+      ],
+      "priority": "warmup",
+      "recommendedUse": "低压力短段热身或技术课",
+      "practiceRecommendation": "适合在不影响学习区通行的前提下，低速找左右刃感觉；优先听现场教学区管理。",
+      "longRunRecommendation": "不作为全天长滑主线。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "可能与初学或教学客群混行；不做大横切练习。",
+        "OSM常见“暮雪”与官网“慕雪”写法不同，旧表长度与地图范围可能不一致。"
+      ],
+      "assessmentBasis": "官网旧表初级、短线；可作热身参考，不属于长距离雪道。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "H16",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "D8",
+      "name": "D8",
+      "matchAliases": [
+        "D8"
+      ],
+      "priority": "secondary",
+      "recommendedUse": "探索备用线、不同坡段的控速",
+      "practiceRecommendation": "先用熟悉的转弯方式观察坡度，再挑视野好、空间足的区段练走刃。",
+      "longRunRecommendation": "可作中等长度巡游备选，不在未熟悉接续时替代主线。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "旧表初中级标签与地图可能不同。",
+        "平均坡度不能证明没有陡段，局部雪面要现场看。"
+      ],
+      "assessmentBasis": "旧表平均坡度相对缓、宽度适中；推荐为条件合适时的备用线。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "D8",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "D13",
+      "name": "D13闪电道",
+      "matchAliases": [
+        "D13闪电道",
+        "闪电道"
+      ],
+      "priority": "connector",
+      "recommendedUse": "熟悉路线后的轻松巡游/转场",
+      "practiceRecommendation": "窄段不练大回山；以可预期的线路、连续控速为主。",
+      "longRunRecommendation": "长度可观但不优先用于放开大弯；更适合作为路线探索候选。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "旧表平均宽度较窄；单板要避免在连接缓段停下后再起步困难。",
+        "官方旧表初中级与部分OSM easy不同，现场标牌优先。"
+      ],
+      "assessmentBasis": "路线较长但平均宽度小，长不等于适合大弯走刃练习。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "D13",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "D3",
+      "name": "D3",
+      "matchAliases": [
+        "D3"
+      ],
+      "priority": "secondary",
+      "recommendedUse": "短段反复练习的备用线",
+      "practiceRecommendation": "确认当天雪况、视野和人流后，可用作重复练弯形的小循环；索道回路先问清。",
+      "longRunRecommendation": "不是重点长滑道。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "没有核实便捷独立循环，不承诺可用某条索道快速重复。",
+        "局部坡度和雪面未知。"
+      ],
+      "assessmentBasis": "官网旧表中级、较短、平均宽度相对可用，作为有条件的练习备选。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "D3",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "D16",
+      "name": "D16",
+      "matchAliases": [
+        "D16"
+      ],
+      "priority": "secondary",
+      "recommendedUse": "中级探索、避免只重复单一道",
+      "practiceRecommendation": "熟悉一趟后再在宽松段练动作；维持可随时调整的速度。",
+      "longRunRecommendation": "作为主线熟悉后的长滑备选。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "官网与OSM可能覆盖不同段落，长度不合并相加。",
+        "不要仅按平均坡度决定路线是否适合。"
+      ],
+      "assessmentBasis": "官网旧表中级、中等长度；候选分类是基于公开资料的编辑判断。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "D16",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "linhai",
+      "name": "林海雪原",
+      "matchAliases": [
+        "林海雪原"
+      ],
+      "priority": "connector",
+      "recommendedUse": "转场连接",
+      "practiceRecommendation": "保持可预测的滑行线，提前观察人流，不作为大弯/回山练习场。",
+      "longRunRecommendation": "只把它当连接段，不当独立长滑目标。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "官网旧表为窄连接道，单板需留意平缓段停板。",
+        "林海名称不代表可滑进树林或离开边界。"
+      ],
+      "assessmentBasis": "连接道的任务是安全转场，与走刃训练目标不同。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "linhai",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "lingyun",
+      "name": "凌云大道",
+      "matchAliases": [
+        "凌云大道"
+      ],
+      "priority": "defer",
+      "recommendedUse": "高级坡段，需具备相应能力",
+      "practiceRecommendation": "不安排为走刃动作定型场；若当天自评对陡硬坡仍需频繁急刹，就不进入。",
+      "longRunRecommendation": "进入前应具备相应高级坡段能力，并核实当天条件。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "官网旧表列为高级，不能仅按平均数据判断实际难度。",
+        "初次滑高级道应先核实最陡段和退路，不能靠3D判断实际抓雪能力。"
+      ],
+      "assessmentBasis": "高级陡坡，不作为一般走刃入门练习的优先候选。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "lingyun",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    },
+    {
+      "id": "moguls",
+      "name": "蘑菇道",
+      "matchAliases": [
+        "蘑菇道"
+      ],
+      "priority": "defer",
+      "recommendedUse": "仅作地形信息待确认项",
+      "practiceRecommendation": "不能依据名称安排小蹦；若现场开放且管理方确认适合入门，可先请教练带看，再从不离地的吸收起伏练起。",
+      "longRunRecommendation": "不作为畅滑主线。",
+      "smallTerrainRecommendation": "没有核实该道的可玩雪包、跳点或获准跳跃区域；不标小蹦点。",
+      "limitations": [
+        "官网旧表把它列中级且备注机压雪，名称不能证明当前布有蘑菇地形。",
+        "没有核实当季包型、尺寸、具体位置、开放范围。"
+      ],
+      "assessmentBasis": "名称与旧表不足以支持当前真实设施推断。",
+      "assessmentType": "editorial_judgment_from_published_terrain",
+      "officialTableId": "moguls",
+      "currentSeasonEvidence": null,
+      "sourceRefs": [
+        "operator_table"
+      ],
+      "openingStatus": "unknown"
+    }
+  ],
+  "beginnerTerrain": {
+    "status": "partly_verified_exact_beginner_line_unverified",
+    "currentSeasonVerified": "央视2026-11-14报道当季升级趣味地形公园与大众娱乐专区。",
+    "currentSeasonNotVerified": [
+      "具体对公众开放的入门单板地形线及当日开放情况",
+      "是否有XS或可不离地通过的小包线",
+      "设施尺寸、落地区、具体GPS位置及通行方向",
+      "是否要求头盔贴、签署规则、教练陪同或额外收费"
+    ],
+    "historicalEvidence": "2023–2024雪季人民网报道明确列有初级地形公园，但不能据此保证2026–2027设施保留或同位置开放。",
+    "importantDistinction": "趣味地形公园和大众娱雪区的报道，不足以证明存在适合初学者的小跳台；也不能把大冬会大跳台、U 型槽当作入门地形。",
+    "coordinates": null,
+    "verifiedFeatures": [],
+    "renderInstruction": "不要创建虚构雪包、跳台位置或落地坡；若展示社区公园名称，标记设施与开放待核实。",
+    "onSiteQuestion": "可向管理方询问：当天哪个区域有对公众开放的入门地形线？入口、难度、设施尺寸、能否不离地通过、落地区及使用规则是什么？",
+    "plan": "先向现场管理方确认适用能力、开放范围与规则，再决定是否使用；未确认时不要临时以道边雪包替代。",
+    "sourceRefs": [
+      "current_cctv",
+      "historical_park",
+      "current_opening"
+    ]
+  },
+  "routePlanningCaveats": [
+    "优先级不是自动连接路线；雪道间如何转场、索道是否营业必须对照当日官方图。",
+    "部分OSM路线分为多个段，官网整道数据不能重复叠加；旧表无雪季，原始数值见official-pistes.json。",
+    "公开约44米地形格网可以看山体高低，不能识别几米大小的雪包、沟槽、雪道边界或跳台落地坡。",
+    "公开资料中的星级或点评不代表现场滑行条件。"
+  ],
+  "eventNote": "央视报道专业赛道在集训与正式比赛时段临时管控，政务宣传另提及部分专业场地赛后开放；具体占道与公众地形开放情况仍需核对官方当日公告。",
+  "sources": {
+    "operator_table": {
+      "title": "北大湖官网雪道概况（未标雪季旧表）",
+      "url": "https://www.beidahu.com/about/6.html",
+      "date": null
+    },
+    "current_opening": {
+      "title": "吉林发布政务转载：2026–2027雪季开板",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34488092",
+      "date": "2026-11-16"
+    },
+    "current_cctv": {
+      "title": "央视开板采访：趣味地形公园升级",
+      "url": "https://news.cctv.com/2026/11/14/ARTICOJjWzFt4CdYSK7NueBY261114.shtml",
+      "date": "2026-11-14"
+    },
+    "historical_park": {
+      "title": "人民网：2023–2024雪季含初级地形公园",
+      "url": "https://jl.people.com.cn/n2/2023/1118/c349771-40645850.html",
+      "date": "2023-11-18"
+    },
+    "event": {
+      "title": "吉林省政府：当季规模与赛事安排",
+      "url": "https://jl.gov.cn/szfzt/jlyhyshjjxs/dxzf/202611/t20261117_3686608.html",
+      "date": "2026-11-17"
+    }
+  }
+}

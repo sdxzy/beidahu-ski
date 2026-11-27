@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25493d">
+  <meta name="description" content="吉林北大湖行前指南：探索公开历史地形3D、了解雪道和住滑设施、查询公共交通。">
+  <title>北大湖 · 山间滑行手册</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <a class="brand" href="#mountain" data-page="mountain" aria-label="北大湖山间滑行手册首页">
+      <svg class="brand-mark" viewBox="0 0 48 40" fill="none" aria-hidden="true"><path d="M3 33 17 10l8 12 7-17 13 28H3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m12 19 5 4 4-6M28 14l5 4 3-5M4 39h40" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span><strong>北大湖</strong><small>山间滑行手册</small></span>
+    </a>
+    <nav class="main-nav" aria-label="主要导航">
+      <button class="nav-button active" data-page="mountain" aria-current="page" type="button">探索雪山</button>
+      <button class="nav-button" data-page="plan" type="button">我的滑行<span class="nav-count" id="saved-count">0</span></button>
+      <button class="nav-button" data-page="stay" type="button">住与吃</button>
+      <button class="nav-button" data-page="travel" type="button">到达雪场</button>
+    </nav>
+    <button class="trip-button" id="trip-open" type="button"><span class="status-dot"></span><span>设置我的行程</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+  </header>
+
+  <main id="main" class="site-main">
+    <section class="page" id="page-mountain" aria-labelledby="mountain-title">
+      <div class="page-intro mountain-intro">
+        <div><div class="eyebrow"><span class="small-rule"></span>吉林 · 北大湖<span class="eyebrow-divider">/</span>2026—27 雪季</div><h1 id="mountain-title">先看懂山，再自由滑。</h1><p class="intro-copy">看山体起伏、路线走向与有来源的道宽，提前挑选候选雪道。</p></div>
+        <div class="rider-chip"><span class="rider-chip-icon" aria-hidden="true">↗</span><div><strong>提前了解山体与雪道</strong><span>坡度 / 道宽 / 路线走向</span></div></div>
+      </div>
+      <div class="mountain-layout">
+        <aside class="route-sidebar" aria-label="雪道选择">
+          <div class="sidebar-heading"><h2>选一条线</h2><span id="route-count" class="count-label">载入中</span></div>
+          <label class="search-wrap"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.5"/></svg><input id="route-search" type="search" placeholder="找雪道名称或编号" aria-label="搜索雪道名称或编号" autocomplete="off"></label>
+          <div class="route-filters" role="group" aria-label="雪道筛选"><button type="button" data-filter="recommended" class="active" aria-pressed="true">候选参考</button><button type="button" data-filter="all" aria-pressed="false">全部</button><button type="button" data-filter="saved" aria-pressed="false">已收藏</button></div>
+          <div id="route-list" class="route-list" aria-label="可选雪道"><p class="empty-state">正在整理山上的路线…</p></div>
+          <div class="sidebar-footnote"><span class="mini-compass" aria-hidden="true">↟</span><p>先看路线，再看当天雪况。<br>社区分级以现场标牌为准。</p></div>
+        </aside>
+        <div class="mountain-content">
+          <div class="map-shell">
+            <div id="map-stage" class="map-stage" role="region" aria-label="可旋转、缩放的北大湖历史地形3D预览">
+              <div id="map-labels" class="map-labels" aria-hidden="true"></div>
+              <div class="map-toolbar"><span class="terrain-stamp"><i></i>历史地形 · 1:1</span><div class="map-view-controls" role="group" aria-label="地图视角"><button type="button" id="view-route" class="map-button active" title="查看选中雪道的完整路线" aria-pressed="true">选中雪道</button><button type="button" id="view-all" class="map-button" title="全山视角" aria-pressed="false">全山</button><button type="button" id="view-top" class="map-button" title="俯视地形" aria-pressed="false">俯视</button><button type="button" id="fullscreen" class="map-button icon-button" title="切换全屏" aria-label="切换地图全屏"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div></div>
+              <div id="loading" class="map-loading" role="status"><span class="loading-orbit" aria-hidden="true"></span><strong>正在展开北大湖的山形</strong><span>读取公开历史高程与雪道线</span></div>
+              <div class="width-readout" id="map-width-card"><span>旧表平均宽度</span><strong id="map-width-value">—</strong><small id="map-width-note">载入宽度来源</small><button id="map-width-focus" type="button">近看道宽 ↗</button></div>
+              <div id="camera-notice" class="camera-notice" hidden></div>
+              <div id="live-hud" class="live-hud" hidden><div><span>沿线距离</span><strong id="hud-distance">—</strong></div><div><span>百米均坡估计</span><strong id="hud-slope">—</strong></div><div><span>海拔</span><strong id="hud-altitude">—</strong></div></div>
+              <div class="map-bottom"><span id="map-help">拖动旋转 · 滚轮缩放 · 点选雪道</span><button class="map-source-link" data-open-data type="button">数据说明 ↗</button></div>
+            </div>
+            <div class="map-legend"><span><i class="legend-line easy"></i>初级</span><span><i class="legend-line intermediate"></i>中级</span><span><i class="legend-line advanced"></i>高级</span><span><i class="legend-line unknown"></i>未分级 / 连接</span><span><i class="legend-line lift"></i>索道</span><span class="legend-width"><i class="legend-band"></i>色带：平均宽度示意</span><span><i class="legend-centerline"></i>细线：宽度或范围待核实</span><small>橙色为选中雪道 · 其余颜色为社区分级 · 非实测边界</small></div>
+          </div>
+          <div class="data-status" role="note"><strong>用于行前预览</strong><span>历史山形 · 当日开放未知 · 现场认路请看雪场标牌</span></div>
+          <div class="width-context"><div><strong id="width-context-title">宽度直接画在雪道上。</strong><p id="width-context-copy">色带按官网旧表平均宽度示意，横尺直接标数值。点“近看道宽”比较人与雪道的比例。</p></div><button type="button" class="button button-outline" id="follow-rider">跟着滑手走 ↗</button></div>
+          <details class="source-audit"><summary>数据从哪里来，校准到了哪一步？</summary><div id="calibration-summary"></div></details>
+          <article class="route-detail" aria-labelledby="route-title">
+            <div class="detail-heading"><div><div class="route-kicker">先了解这条线</div><h2 id="route-title">选一条雪道，看看它的起伏。</h2><div id="route-tag" class="route-tag"></div></div><button id="save-route" class="button button-outline save-button" type="button">＋ 加入我的滑行</button></div>
+            <p id="route-advice" class="route-advice">选择左侧路线，查看适合你的练习方式、沿线坡度和长滑建议。</p>
+            <div id="route-metrics" class="route-metrics"><div><span>长度</span><strong>—</strong></div><div><span>落差</span><strong>—</strong></div><div><span>平均坡度</span><strong>—</strong></div><div><span>平均宽度</span><strong>—</strong></div></div>
+            <div class="route-player">
+              <div class="player-heading"><div><span class="section-label">沿线预览</span><span class="player-subtitle">人物与山体均按米制比例</span></div><div class="camera-switch" role="group" aria-label="路线预览视角"><button id="view-orbit" type="button" class="active">整条雪道</button><button id="view-width" type="button">近看道宽</button><button id="view-follow" type="button">跟随滑手</button><button id="view-ride" type="button">人眼高度</button></div></div>
+              <div class="player-controls"><button id="play-route" class="button button-primary" type="button">播放路线</button><label class="speed-control">速度 <select id="play-speed" aria-label="预览速度"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select></label><div class="scrubber"><input id="route-progress" type="range" min="0" max="1000" value="0" step="1" aria-label="拖动查看路线进度"><span id="scrub-caption">拖动到任意位置，看看那一段。</span></div></div>
+              <div class="profile-heading"><span>沿线海拔</span><small>历史地形估算 · 不是雪面测绘</small></div><svg id="elevation-profile" class="elevation-profile" role="img" aria-label="所选雪道距离与海拔剖面"></svg>
+            </div>
+            <div id="route-evidence" class="route-evidence">官网资料、地图线长与地形估算会分别标注。平均宽度不代表每个位置的实际宽度。</div>
+          </article>
+        </div>
+      </div>
+      <div class="mountain-afterword"><div><span class="eyebrow">看山，也知道边界</span><p>这里还原山体与公开雪道线，帮助你理解路线。几米大小的雪包、冰面与跳台，不在这些高程数据里。</p></div><button id="about-data" class="text-link" type="button">了解这座 3D 山的来源 <span>↗</span></button></div>
+    </section>
+
+    <section class="page" id="page-plan" aria-labelledby="plan-title" hidden>
+      <div class="page-intro"><div><div class="eyebrow"><span class="small-rule"></span>你的山间节奏</div><h1 id="plan-title">滑得顺，比滑得多重要。</h1><p class="intro-copy">按自己的能力、体力和当天开放情况挑选路线，先看清楚，再安排滑行。</p></div><button id="add-starters" class="button button-primary" type="button">加入推荐路线</button></div>
+      <div class="rider-note"><span class="note-index">路线参考</span><p><strong>具备相应能力后，再选择中级道</strong>可先比较阳光、星光，再结合能力与当天雪况决定是否选择青云、岗梁、追风。窄连接道不安排大回山；高级道不必为了打卡硬上。</p></div>
+      <section class="content-section"><div class="section-heading"><div><span class="eyebrow">你的路线夹</span><h2>想滑的，先收在这里。</h2></div><span class="subtle-label">收藏只保存在这台设备的浏览器里</span></div><div id="saved-routes" class="saved-routes"><div class="empty-state large"><span class="empty-symbol">↟</span><h3>先选几条你喜欢的路线</h3><p>去探索雪山，加入收藏；或查看通用候选路线。</p><button class="text-link" data-page="mountain" type="button">去看雪道 →</button></div></div></section>
+      <section class="content-section comparison-section"><div class="section-heading"><div><span class="eyebrow">放在一起看</span><h2>坡度、宽度和距离，各说一件事。</h2></div></div><div class="table-scroll"><table id="comparison" class="comparison-table"><thead><tr><th scope="col">路线</th><th scope="col">平均宽度</th><th scope="col">平均坡度</th><th scope="col">适合做什么</th><th scope="col">看路线</th></tr></thead><tbody><tr><td colspan="5" class="table-empty">收藏路线后，在这里对比。</td></tr></tbody></table></div><p class="fine-print">平均坡度不等于最陡段；平均宽度不等于最窄处。官网旧表和地图估算各自保留来源。</p></section>
+      <section class="content-section"><div class="section-heading"><div><span class="eyebrow">行前与滑行 · 通用步骤</span><h2>留出时间，也留一点余力。</h2></div><span class="subtle-label">按自己的时间安排</span></div><div class="day-grid"><article class="day-card"><span class="day-number">01</span><div class="day-copy"><small>抵达日</small><h3>入住，准备好明天</h3><p>到达雪场，完成接驳与入住。取票、调试装备，确认第二天开放的雪道和索道。</p><span class="day-tag">不把赶路后的夜滑排成必选</span></div></article><article class="day-card"><span class="day-number">02</span><div class="day-copy"><small>热身与适应</small><h3>先找到舒服的弯</h3><p>星光热身，阳光挑空旷段练动作；午后熟悉青云。每条先看一趟，再决定怎么练。</p><span class="day-tag">动作质量优先</span></div></article><article class="day-card"><span class="day-number">03</span><div class="day-copy"><small>熟悉后再拓展</small><h3>把节奏带上长线</h3><p>青云、岗梁、追风按开放情况选一两条。若小地形入门区经现场确认，再单独安排体验。</p><span class="day-tag">留时间休息和喝水</span></div></article><article class="day-card"><span class="day-number">04</span><div class="day-copy"><small>返程日</small><h3>从容收尾</h3><p>按车次或航班倒推离店时间。返程余量充足才考虑短滑，不把最后一趟变成赶时间。</p><span class="day-tag">接驳和还装备都要算时间</span></div></article></div></section>
+      <aside class="terrain-note"><span class="terrain-note-mark" aria-hidden="true">↗</span><div><span class="eyebrow">关于入门地形区域</span><h3>小蹦，先找到真正的入门线。</h3><p>当季报道提到了趣味地形公园升级，但入门线的位置、尺寸与当日开放尚未核实。到场询问指定区域、难度和通行规则；不把道边雪包或机压道当作跳跃许可。</p><p class="terrain-question">向工作人员说明自己的实际水平，再询问：“今天哪条入门线开放，是否需要教练陪同？”</p></div></aside>
+    </section>
+
+    <section class="page" id="page-stay" aria-labelledby="stay-title" hidden>
+      <div class="page-intro"><div><div class="eyebrow"><span class="small-rule"></span>住近一点，滑得从容一点</div><h1 id="stay-title">把好体力，留在雪道上。</h1><p class="intro-copy">比较住滑设施与套餐，再看酒店到雪道的真实动线。</p></div><div class="intro-aside"><span>选择顺序</span><strong>动线 → 套餐 → 房型</strong></div></div>
+      <div id="price-note" class="notice"><strong>先看清包含什么</strong><span>展示酒店公共设施资料；实时房价请按自己的日期查询。入住、雪票、租具和夜场分别核对。</span></div>
+      <div id="hotel-cards" class="hotel-grid"><p class="empty-state">正在整理住宿选择…</p></div>
+      <section class="content-section"><div class="section-heading"><div><span class="eyebrow">一眼核对</span><h2>“住滑”两个字，还不够。</h2></div></div><div class="check-grid"><article><span>01</span><h3>几人，几天，哪种票</h3><p>含票人数、有效日期、入退房当天能否滑，初级区还是全山，是否含夜场。</p></article><article><span>02</span><h3>雪具和课程是否另付</h3><p>雪板、雪鞋、头盔、寄存柜、教练课与押金，逐项看订单说明。</p></article><article><span>03</span><h3>滑进滑出怎么走</h3><p>确认接哪条道、适合什么水平、连接道何时开放；不要只看直线距离。</p></article><article><span>04</span><h3>天气变化，如何退改</h3><p>核对取消截止时间，以及交通延误、部分雪道关闭时的实际条款。</p></article></div></section>
+      <section class="content-section"><div class="section-heading"><div><span class="eyebrow">热饭，热水，好好休息</span><h2>吃饭跟着滑行节奏走。</h2></div></div><div id="food-guide" class="food-guide"><p class="empty-state">正在整理吃饭与补给建议…</p></div></section>
+      <section class="budget-panel" aria-labelledby="budget-heading"><div class="budget-intro"><span class="eyebrow">自己拨一拨预算</span><h2 id="budget-heading">先有范围，再做选择。</h2><p>按天数和一间房的 1–2 位成人估算。输入实际报价；更多人需另查房型和套餐。</p><div class="budget-total-box"><span>预计人均总计</span><div id="budget-total">—</div><small>估算，不代表已预订</small></div></div><div class="budget-fields"><label><span>每间房每晚 <small>元 / 间夜</small></span><input id="budget-room" type="number" min="0" step="100" value="" placeholder="填写报价" inputmode="decimal"></label><label><span>未含雪票 / 租具总额 <small>元 / 人，本次</small></span><input id="budget-ski" type="number" min="0" step="50" value="" placeholder="没有额外费用填 0" inputmode="decimal"><small>套餐已含所需雪票、且自带装备时填 0</small></label><label><span>每日餐饮 <small>元 / 人天</small></span><input id="budget-food" type="number" min="0" step="10" value="" placeholder="自行估算" inputmode="decimal"></label><label><span>往返交通合计 <small>元 / 人</small></span><input id="budget-travel" type="number" min="0" step="100" value="" placeholder="填写报价" inputmode="decimal"></label><p class="budget-footnote">请自行填写报价；交通税费、接驳及教练、保险和机动消费另计。房费按实际入住分摊。</p></div></section>
+    </section>
+
+    <section class="page" id="page-travel" aria-labelledby="travel-title" hidden>
+      <div class="page-intro"><div><div class="eyebrow"><span class="small-rule"></span>从交通节点，到山脚</div><h1 id="travel-title">赶路少一点，滑雪多一点。</h1><p class="intro-copy">飞机接机场巴士，或高铁到吉林再转车。把最后一段接驳一起算，才是完整行程。</p></div><div class="intro-aside"><span>两个交通节点</span><strong>长春龙嘉机场 / 吉林站</strong></div></div>
+      <div id="transport-cards" class="transport-grid"><p class="empty-state">正在整理公共交通与接驳资料…</p></div>
+      <section class="content-section"><div class="section-heading"><div><span class="eyebrow">按这个顺序安排</span><h2>让每一段接得上。</h2></div></div><div id="travel-timeline" class="travel-timeline"><p class="empty-state">正在整理出发与返程时间线…</p></div></section>
+      <div class="travel-notes"><article><span class="eyebrow">带雪板出门</span><h3>行李规则，和票一起查。</h3><p>向航空公司确认雪板包尺寸、计件方式和托运费用；高铁与接驳车确认携带及放置要求。不要用普通行李额度推断雪具一定免费。</p></article><article><span class="eyebrow">返程多留一点余量</span><h3>山路和航班，不按滑行节奏走。</h3><p>离店时间要算上还装备、取寄存、等车、道路天气和车站机场手续。班车需预订时提前锁定，不把打车视作随时有车。</p></article><article><span class="eyebrow">临近出发再确认</span><h3>看当日公告，而不是旧截图。</h3><p>机场巴士与吉林站接驳班次、雪道开放、赛事训练占道、新索道投用情况，都以当季官方通知和实际预订结果为准。</p></article></div>
+      <div class="contact-strip"><div><span class="eyebrow">北大湖官方咨询</span><a href="tel:4007706789">400-770-6789</a></div><p>询问班车、酒店连接道、入门地形与当日开放情况，尽量一次核对清楚。</p><a class="button button-outline" href="https://www.beidahu.com/" target="_blank" rel="noopener noreferrer">查看官方信息 ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div><span class="footer-brand">北大湖 · 山间滑行手册</span><p>山体有形，雪况每天不同。</p></div><div class="footer-meta"><span>资料核对：2026 年 11 月</span><span>地图 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap 贡献者</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">ODbL</a> · 高程 Copernicus DEM GLO-30</span><p class="fine-print">produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved</p><p class="fine-print">The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30. <a href="https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N43_00_E126_00_DEM/INFO/eula_F.pdf" target="_blank" rel="noopener noreferrer">Licence and redistribution terms</a></p><button class="text-link" data-open-data type="button">数据、来源与使用边界 ↗</button></div></footer>
+
+  <dialog id="data-dialog" class="modal data-modal" aria-labelledby="data-dialog-title"><form method="dialog"><button class="modal-close" type="submit" aria-label="关闭数据说明">×</button></form><div class="eyebrow">真实数据，清楚的边界</div><h2 id="data-dialog-title">这座山，真实到哪里？</h2><div id="data-explanation" class="data-explanation"><p>地形来自历史 Copernicus DEM GLO-30 高程，雪道线来自 OpenStreetMap 社区数据。它们能帮助理解山体、走向与起伏，不能反映当前雪面和完整当季雪道。</p><p>宽度、坡度、官方长度与模型估算会分别注明。平均宽度不等于逐点测绘；3D 不用于判断雪包、跳台或实时通行。</p></div><div class="modal-footnote">滑行时以现场标牌、封闭线和工作人员说明为准。</div></dialog>
+  <dialog id="trip-dialog" class="modal trip-modal" aria-labelledby="trip-dialog-title"><form method="dialog"><button class="modal-close" type="submit" aria-label="关闭行程设置">×</button></form><div class="eyebrow">我的行程</div><h2 id="trip-dialog-title">把时间留给雪山。</h2><p class="modal-intro">此预算限单间双人房、最多 2 位成人。自行填写日期与人数，仅用于本地估算；不会自动查询酒店报价。</p><div class="trip-fields"><label>到达日期<input id="trip-start" type="date" value=""></label><label>离开日期<input id="trip-end" type="date" value=""></label><label class="people-field">同住成人（1–2 位）<input id="trip-people" type="number" min="1" max="2" step="1" value="" placeholder="请填写" inputmode="numeric"></label></div><p id="trip-error" class="form-error" role="alert"></p><button id="trip-save" class="button button-primary full-width" type="button">保存行程</button><p class="fine-print">只保存到此浏览器，不会预订酒店、雪票或交通。</p></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
